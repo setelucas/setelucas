@@ -7,7 +7,7 @@
 <p align="center">📍 Rondonópolis/MT · 🌎 Disponível para trabalho remoto</p>
 
 <p align="center">
-  <a href="mailto:SEU_EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="mailto:lucassete025@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://www.linkedin.com/in/lucas-dos-santos-sete-oliveira-46355b2b1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
